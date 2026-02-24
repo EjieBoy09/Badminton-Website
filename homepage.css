@@ -1,0 +1,516 @@
+:root{
+    --border-color:#E5E7EB;
+    --outline-color:#cccccc;
+
+    /* ======================== BACKGROUND BUTTON COLORS ======================== */
+    --color-bg-button: var(--bg-color-accent);
+    --color-bg-button-hover: var(--bg-color-accent-hover);
+
+    /* ======================== BOARDER RADIUS ======================== */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+
+    /* ======================== BOX SHADOW ======================== */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+    /* ======================== FONT FAMILY ======================== */
+    --font-heading: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* ======================== FONT SIZE ======================== */
+    --font-100: 14px; 
+    --font-200: 16px; 
+    --font-300: 20px;
+    --font-400: 24px;
+    --font-500: 32px; 
+    --font-600: 36px;
+    
+    --text-body: var(--font-200);
+    --text-title: var(--font-600);
+    --text-caption: var(--font-100);
+
+    /* ======================== BACKGROUND COLORS ======================== */
+    --bg-color-primary:#e7ecf7;
+    --bg-color-secondary: #C0C9EE;
+    --bg-color-accent: #A2AADB;
+    --bg-color-accent-hover: #898AC4;
+    --bg-color-surface: #FFFFFF;
+
+    /* ======================== TEXT COLORS ======================== */
+    --text-on-primary: #1B2440;
+    --text-on-secondary:#1B2440;
+    --text-on-accent: #1B2440;
+    --text-on-accent-hover: #FFFFFF;
+    --text-on-surface: #1B2440;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--bg-color-primary);
+    font-family: var(--font-body);
+}
+
+/* HEADER CSS */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+    box-shadow: var(--shadow-md);
+    background-color: var(--bg-color-secondary);
+}
+
+/* ICON SIDE*/
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-on-secondary);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+/* IMAGE */
+.header-icon {
+    height: 100%;
+    width: 70px;
+    border-radius: 50px;
+    transition: box-shadow 0.5s ease;
+    margin-right: 3px;
+}
+
+.header-icon:hover {
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+}
+
+/* NAVIGATION */
+.header-nav {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* HEADER NAVIGATION BUTTON */
+.header-button {
+    align-items: center;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    justify-content: center;
+    display: inline-flex;
+    transition: all 0.3s ease-in-out;
+    background-color: var(--color-bg-button);
+    color: var(--text-on-accent);
+}
+
+.header-button:hover {
+    cursor: pointer;
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.header-button:focus {
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+/* SELECTED HEADER BUTTON */
+.selected-header-button{
+    align-items: center;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    justify-content: center;
+    display: inline-flex;
+    transition: transform 0.5s ease-in-out;
+    background-color: #797aad;
+    color: var(--text-on-accent);
+    box-shadow: var(--shadow-md);
+}
+
+/* BADMINTON HISTORY */
+.badminton-history{
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+    margin: 40px 20px;
+    padding: 20px;
+    background-color: var(--bg-color-secondary);
+    border-radius: var(--radius-md);
+}
+
+.badminton-history_title{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    color: var(--text-on-accent);
+    font-family: var(--font-heading);
+}
+
+.badminton-history-image-side{
+    display: flex;
+    transition: transform 0.5 ease;
+}
+
+.badminton-history-image-side img{
+    height: 25vw;
+    width: auto;
+    max-width: 1000px;
+    margin-top: 10px;
+    margin-left: 20px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+/* RIGHT SIDE CONTENT */ 
+.badminton-history-image-right-side{
+    margin-left: 10px;
+    align-self: center;
+    background-color: var(--bg-color-accent);
+    border-radius: var(--radius-sm);
+    padding: 8px;
+    box-shadow: var(--shadow-md);
+} 
+
+.badminton-history-image-right-side p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.5px; 
+    color: var(--text-on-accent);   
+}
+
+/* LOWER SIDE CONTENT */ 
+.lower-content-side{
+    justify-content: center;
+    align-items: center;  
+    background-color: var(--bg-color-accent);
+    border-radius: var(--radius-md);
+    padding: 8px;
+    margin-top: 10px;  
+    box-shadow: var(--shadow-lg);
+}
+
+.lower-content_title{
+    text-align: center;
+    margin-bottom: 5px;
+    color: var(--text-on-accent);
+    font-family: var(--font-heading);
+}
+
+.lower-content-side p{
+    letter-spacing: 0.5px;
+    color: var(--text-on-accent);
+}
+
+/* EQUIPMENT EVOLUTION */
+.badminton-evolution{
+    padding: 30px;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-color-secondary);
+    width: 90%;
+    margin: 0 auto;
+}
+
+.badminton-evolution-title{
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: var(--text-title);
+    color: var(--text-on-secondary);
+    font-family: var(--font-heading);
+}
+
+.badminton-evolution_wrapper{
+    display: flex;
+    justify-content: space-evenly;
+    flex: wrap;
+}
+
+.badminton-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    height: auto;
+    background-color: var(--bg-color-accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+}
+
+.badminton-item img{
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+}
+
+.badminton-item_image_wrapper{
+    height: 450px;
+    width: 450px;
+    padding: 15px 15px 0 15px;
+    object-fit: cover;
+}
+
+.item-content{
+    padding: 0 10px 10px 10px;
+}
+.item-content_title{
+    text-align: center;
+    margin: 10px 0 5px 0;
+    color: var(--text-on-accent);
+    font-family: var(--font-heading);
+}
+
+/* BADMINTON GOATS */
+.single-goat-title{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    color: var(--text-on-primary);
+    font-weight: bold;
+    font-family: var(--font-heading);
+}
+.badminton-goats{
+    justify-content: center;
+    padding: 5px 10px;
+    width: 100%;
+    margin-top: 100px;
+}
+.badminton-goats ul{
+    list-style: none
+}
+
+/* SINGLES GOAT */
+.singles-goat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.singles-image-side{
+    display: block;
+}
+
+.singles-image-side img{
+    border-radius: var(--radius-lg);
+    height: 35vw;
+    width: auto;
+    box-shadow: var(--shadow-lg);
+}
+
+.singles-image_caption{
+    text-align: center;
+    color: var(--text-on-primary);
+    font-family: var(--font-heading);
+}
+
+.singles-goat-content{
+    align-self: center;
+    justify-content: center;
+    margin-left: 8px;
+    padding: 10px;
+    background-color: var(--bg-color-accent);
+    color: var(--text-on-accent);
+    border-radius: var(--radius-md);
+    list-style: none;
+}
+
+/* DOUBLES GOAT */
+.doubles-goat-title{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    color: var(--text-on-primary);
+    font-weight: bold;
+}
+
+.doubles-goat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doubles-image-side{
+    display: block;
+}
+
+.doubles-image-side img{
+    border-radius: var(--radius-lg);
+    height: 30vw;
+    width: auto;
+    align-items: center;
+    box-shadow: -4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.doubles-image_caption{
+    text-align: center;
+    color: var(--text-on-primary);
+    font-family: var(--font-heading);
+}
+
+.doubles-goat-content{
+    align-self: center;
+    justify-content: center;
+    margin-right: 10px;
+    padding: 10px;
+    background-color: var(--bg-color-accent);
+    color: var(--text-on-accent);
+    border-radius: var(--radius-md);
+}
+
+/* FREQUENTLY ASK QUESTIONS */
+.home-faq {
+    max-width: 700px;
+    margin: 100px auto;
+}
+
+.faqs-title{
+    color: var(--text-on-primary);
+    font-family: var(--font-heading);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.home-faq_wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* FAQS ITEM */
+.faq-item{
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-color-primary);
+    box-shadow: var(--shadow-md);
+    transition: all 0.5s ease;
+}
+
+.faq-item:hover{
+    background-color: var(--bg-color-secondary);
+    color: var(--text-on-secondary);
+}
+
+/* QUESTION */
+.faq-question{
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%;
+    background-color: transparent;
+    border: transparent;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 20px;
+    color: var(--text-on-primary);
+}
+
+/* ANSWER */
+.faq-answer{
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.6s ease-in-out;
+    padding: 0 20px;
+}
+
+.faq-answer p{
+    font-family: Arial;
+    margin: 16px 0;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 200px;
+}
+
+.faq-item.active .icon {
+  transform: translateY(10px);
+}
+
+.icon {
+  transition: transform 0.6s ease;
+}
+
+/* FOOTER */
+.footer{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    position: sticky;
+    background-color: var(--bg-color-secondary);
+    color: var(--text-on-secondary);
+    width: 100%;
+    height: 100%;
+    gap: 100px;
+    margin-top: 100px;
+    padding: 0 10px;
+    box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.footer ul{
+    list-style: none;
+}
+
+.footer-left-side li a{
+    display: flex;
+    align-items: center;
+    padding: 1px;
+}
+
+.footer-center-side li a{
+    display: flex;
+    align-items: center;
+    padding: 1px;
+}
+
+.footer-title{
+    font-family: var(--font-heading);
+    text-align: center;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+.footer img{
+    margin-right: 3px;
+    width: auto;
+    height: 24px;
+}
+
+.footer a {
+    text-decoration: none; 
+    color: black;
+}
+
+.footer a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.footer a span:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.footer-right-side li{
+    padding: 5px;
+}

@@ -1,0 +1,463 @@
+:root{
+    --border-color:#E5E7EB;
+    --outline-color:#cccccc;
+
+    /* ======================== BACKGROUND BUTTON COLORS ======================== */
+    --color-bg-button: var(--bg-color-accent);
+    --color-bg-button-hover: var(--bg-color-accent-hover);
+
+    /* ======================== BOARDER RADIUS ======================== */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+
+    /* ======================== BOX SHADOW ======================== */
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.16);
+
+    /* ======================== FONT FAMILY ======================== */
+    --font-heading: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', sans-serif;   
+
+    /* ======================== FONT SIZE ======================== */
+    --font-100: 14px; 
+    --font-200: 16px; 
+    --font-300: 20px;
+    --font-400: 24px;
+    --font-500: 32px; 
+    --font-600: 36px;
+    
+    --text-body: var(--font-200);
+    --text-title: var(--font-600);
+    --text-caption: var(--font-300);
+
+    /* ======================== BACKGROUND COLORS ======================== */
+    --bg-color-primary:#e7ecf7;
+    --bg-color-secondary: #C0C9EE;
+    --bg-color-accent: #A2AADB;
+    --bg-color-accent-hover: #898AC4;
+    --bg-color-surface: #FFFFFF;
+
+    /* ======================== TEXT COLORS ======================== */
+    --text-on-primary: #1B2440;
+    --text-on-secondary:#1B2440;
+    --text-on-accent: #1B2440;
+    --text-on-accent-hover: #FFFFFF;
+    --text-on-surface: #1B2440;
+}
+* {
+    margin: 0;
+    padding: 0;
+    color: var(--text-on-primary);
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--bg-color-primary);
+    font-family: var(--font-body);
+}
+
+/* HEADER CSS */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    background-color: var(--bg-color-secondary);
+}
+
+/* ICON SIDE*/
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-on-secondary);
+    font-family: var(--font-heading);
+    font-weight: 900;
+    font-size: 20px;
+    margin-left: 5px;
+}
+
+/* IMAGE */
+.header-icon {
+    height: 100%;
+    width: 70px;
+    border-radius: 50px;
+    transition: box-shadow 0.5s ease;
+    margin-right: 3px;
+}
+
+.header-icon:hover {
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* NAVIGATION */
+.header-nav {
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* HEADER NAVIGATION BUTTON */
+.header-button {
+    align-items: center;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    justify-content: center;
+    display: inline-flex;
+    transition: all 0.3s ease-in-out;
+    background-color: var(--color-bg-button);
+    color: var(--text-on-accent);
+}
+
+.header-button:hover {
+    cursor: pointer;
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.header-button:focus {
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+/* SELECTED HEADER BUTTON */
+.selected-header-button{
+    align-items: center;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: var(--radius-sm);
+    justify-content: center;
+    display: inline-flex;
+    transition: transform 0.5s ease-in-out;
+    background-color: #797aad;
+    color: var(--text-on-accent);
+    box-shadow: var(--shadow-md);
+}
+
+/* BASIC TRAINING VIDEOS*/
+.basic-training {
+    display: flex;
+    margin-top: 100px;
+    padding: 10px;
+    background-color: #E5EEF8;
+    box-shadow: var(--shadow-md);
+    border-radius: var(--radius-md);
+}
+
+.basic-training_title {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    font-family: var(--font-heading);
+}
+
+.basic-training-content {
+    align-self: center;
+    margin-right: 10px;
+    width: 800px;
+    letter-spacing: 1.5px;
+}
+
+.training-video{
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
+} 
+
+.training-video iframe{
+    width: 45%;
+    height: 250px;
+    border-radius: var(--radius-md);
+    transition: box-shadow 0.5s ease;
+}
+
+.training-video iframe:hover{
+    box-shadow: var(--shadow-lg);
+}
+
+/*FAMOUS TRAINING CAMPS */
+.training-camps{
+    margin-top: 100px;
+    background-color: #9ebcdb;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 20px;
+}
+
+.training-camps-title{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    font-family: var(--font-heading);
+}
+
+.training-camps-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.training-camps-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: var(--bg-color-secondary);
+    border-radius: var(--radius-md);
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.training-camps-card-image-wrapper{
+    padding: 15px 15px 0 15px;
+}
+
+.training-camps-card-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    height: 300px;
+    letter-spacing: 1.5px;
+    padding: 0 10px 10px 10px;
+}
+
+.training-camps-card-content_caption{
+    text-align: center;
+    padding: 10px;
+    font-size: var(--text-caption);
+    font-family: var(--font-heading);
+}
+
+.training-camps-card-content-button{
+    margin-top: auto;
+    align-self: flex-end;
+    float: right;
+    padding: 5px;
+    margin: 10px 10px;
+    text-decoration: none;
+    border-radius: var(--boarder-radius-buttons);
+    background-color: var(--color-bg-button);
+    transition: all 0.5s ease-in-out;
+}
+.training-camps-card-content-button:hover{
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.training-camps-card-content-button:focus{
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.training-camps-card img{
+    border-radius: var(--radius-lg);
+    width: 100%;
+    height: 300px;
+    box-shadow: var(--shadow-lg);
+}
+
+/* NEARBY TRAINING CAMPS*/
+.nearby-training-camps{
+    margin-top: 100px;
+    background-color: #9ebcdb;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    padding: 20px;
+}
+
+.nearby-training-camps-title{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: var(--text-title);
+    font-family: var(--font-heading);
+}
+
+
+.nearby-training-camps-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    align-items: stretch;
+}
+
+.nearby-training-camps-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #cad6e2;
+    border-radius: var(--radius-md);
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.nearby-training-camps-card-image-wrapper{
+    padding: 15px;
+}
+
+.nearby-training-camps-card-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    height: 300px;
+    letter-spacing: 1.5px;
+    padding: 0 10px 10px 10px;
+}
+
+.nearby-training-camps-card-content_caption{
+    text-align: center;
+    font-family: var(--font-heading);
+}
+
+.nearby-training-camps-card-content-button{
+    margin-top: auto;
+    align-self: flex-end;
+    float: right;
+    padding: 5px;
+    margin: 10px 10px;
+    text-decoration: none;
+    border-radius: var(--boarder-radius-buttons);
+    background-color: var(--color-bg-button);
+    transition: all 0.5s ease-in-out;
+}
+.nearby-training-camps-card-content-button:hover{
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.nearby-training-camps-card-content-button:focus{
+    background-color: var(--color-bg-button-hover);
+    box-shadow: var(--shadow-md);
+}
+
+.nearby-training-camps-card img{
+    border-radius: var(--radius-lg);
+    width: 100%;
+    height: 300px;
+    box-shadow: var(--shadow-lg);
+}
+
+/* TRAINING NECESSITY */
+.training-necessity-title{
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: var(--text-title);
+    font-family: var(--font-heading);
+    color: var(--text-on-secondary);
+}
+.training-necessity{
+    margin-top: 100px;
+    padding: 20px;
+    border-radius: var(--radius-md);
+    background-color: var(--bg-color-secondary);
+}
+
+.training-necessity-card {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    background-color: var(--bg-color-secondary);
+    border-radius: var(--radius-md);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.10);/*papalitan pa yung shadow kase yung background babaguhen pa*/
+}
+
+.training-necessity-card-image-wrapper{
+    padding: 15px 15px 0 15px;
+}
+
+.training-necessity-card img{
+    border-radius: var(--radius-lg);
+    height: 15vw;   
+    width: 100%;
+}
+
+.training-necessity-card-content{
+    letter-spacing: 1.5px;
+    padding: 0 10px 10px 10px;
+}
+.training-necessity-card-content_caption{
+    margin-top: 5px;
+    text-align: center;
+    font-family: var(--font-heading);
+}
+
+.training-necessity-list{
+    display: flex;
+    gap: 10px;
+}
+
+/* FOOTER */
+.footer{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    position: sticky;
+    background-color: var(--bg-color-secondary);
+    color: var(--text-on-secondary);
+    width: 100%;
+    height: 100%;
+    gap: 100px;
+    margin-top: 100px;
+    padding: 0 10px;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+.footer ul{
+    list-style: none;
+}
+
+.footer-left-side li a{
+    display: flex;
+    align-items: center;
+    padding: 1px;
+}
+
+.footer-center-side li a{
+    display: flex;
+    align-items: center;
+    padding: 1px;
+}
+
+.footer-title{
+    font-family: var(--font-heading);
+    text-align: center;
+    font-weight: bold;
+    padding: 5px 0;
+}
+
+.footer img{
+    margin-right: 3px;
+    width: auto;
+    height: 24px;
+}
+
+.footer a {
+    text-decoration: none; 
+    color: black;
+}
+
+.footer a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.footer a span:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.footer-right-side li{
+    padding: 5px;
+}
